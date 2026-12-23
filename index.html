@@ -20,10 +20,10 @@ button{width:100%;padding:12px;font:600 1rem system-ui;background:var(--go);colo
 <label>Address<textarea name="address" rows="2" required maxlength="300"></textarea></label>
 <label>Stream<select name="stream" required><option value="">Choose</option><option>Bio Science</option><option>Physical Science</option></select></label>
 <label>WhatsApp number<input name="whatsapp" type="tel" required maxlength="16" autocomplete="tel" pattern="(0|\+94)([ \-]?[0-9]){9}" title="Like 0771234567 or +94771234567" placeholder="0771234567"></label>
-<label>Maths marks<input name="maths" type="number" min="0" max="100" inputmode="numeric"></label>
-<label>Science marks<input name="science" type="number" min="0" max="100" inputmode="numeric"></label>
-<label>Tamil marks<input name="tamil" type="number" min="0" max="100" inputmode="numeric"></label>
-<label>Aptitude test marks<input name="aptitude" type="number" min="0" max="100" inputmode="numeric"></label>
+<label>Maths marks<input name="maths" type="number" required min="0" max="100" inputmode="numeric"></label>
+<label>Science marks<input name="science" type="number" required min="0" max="100" inputmode="numeric"></label>
+<label>Tamil marks<input name="tamil" type="number" required min="0" max="100" inputmode="numeric"></label>
+<label>Aptitude test marks<input name="aptitude" type="number" required min="0" max="100" inputmode="numeric"></label>
 <label>Medium<select name="medium" required><option value="">Choose</option><option>Tamil</option><option>English</option></select></label>
 <label>Remarks (optional)<textarea name="remarks" rows="2" maxlength="500"></textarea></label>
 <button disabled>Send application</button>
