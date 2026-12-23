@@ -10,7 +10,7 @@ label{display:block;margin-bottom:14px;font-weight:600}
 input,select,textarea{display:block;width:100%;margin-top:4px;padding:10px;font:inherit;border:1px solid var(--line);border-radius:4px;background:var(--card);color:var(--ink)}
 button{width:100%;padding:12px;font:600 1rem system-ui;background:var(--go);color:#fff;border:0;border-radius:4px}
 </style></head><body>
-<form id="f" method="post" action="https://script.google.com/macros/s/AKfycbxdU4M0Gqqo5qN4iRo6IkqjLahheIs0ShVsP6nn7Ihazp6mNC7VMybQPFo_6ceG7hVEJQ/exec">
+<form id="f" method="post" action="https://script.google.com/macros/s/AKfycbygq8VFlDT5NktPLbzQ4nfEm5pA0vnSsbT8je6ryZEjgTVZCCIu4hc2du6WdvwnkwRMcA/exec">
 <noscript><p>Turn on JavaScript to send this form.</p></noscript>
 <div hidden><input name="website" tabindex="-1" autocomplete="off"></div>
 <h1>Student application</h1>
@@ -24,6 +24,7 @@ button{width:100%;padding:12px;font:600 1rem system-ui;background:var(--go);colo
 <label>Science marks<input name="science" type="number" min="0" max="100" inputmode="numeric"></label>
 <label>Tamil marks<input name="tamil" type="number" min="0" max="100" inputmode="numeric"></label>
 <label>Aptitude test marks<input name="aptitude" type="number" min="0" max="100" inputmode="numeric"></label>
+<label>Medium<select name="medium" required><option value="">Choose</option><option>Tamil</option><option>English</option></select></label>
 <label>Remarks (optional)<textarea name="remarks" rows="2" maxlength="500"></textarea></label>
 <button disabled>Send application</button>
 <p id="msg" role="status"></p>
@@ -32,7 +33,7 @@ button{width:100%;padding:12px;font:600 1rem system-ui;background:var(--go);colo
 const f = document.getElementById("f"), msg = document.getElementById("msg");
 const dob = f.elements.dob;
 dob.oninput = () => dob.setCustomValidity(dob.value > dob.max ? "Date of birth must be before 1 February 2011." : "");
-const URL_ = "https://script.google.com/macros/s/AKfycbxdU4M0Gqqo5qN4iRo6IkqjLahheIs0ShVsP6nn7Ihazp6mNC7VMybQPFo_6ceG7hVEJQ/exec";
+const URL_ = "https://script.google.com/macros/s/AKfycbygq8VFlDT5NktPLbzQ4nfEm5pA0vnSsbT8je6ryZEjgTVZCCIu4hc2du6WdvwnkwRMcA/exec";
 f.querySelector("button").disabled = false;
 f.onsubmit = async e => {
   e.preventDefault();
